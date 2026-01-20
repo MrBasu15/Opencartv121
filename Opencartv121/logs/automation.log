@@ -1,0 +1,16 @@
+2026-01-20 12:04:11 INFO  TC_001_AccountRegistrationTest:15 - ****Staring TC_001_AccountRegistrationTest ****
+2026-01-20 12:04:11 INFO  TC_001_AccountRegistrationTest:19 - Clicked on My_account link
+2026-01-20 12:04:13 INFO  TC_001_AccountRegistrationTest:21 - Clicked on my Registration link
+2026-01-20 12:04:13 INFO  TC_001_AccountRegistrationTest:25 - Providing customer details...
+2026-01-20 12:04:15 INFO  TC_001_AccountRegistrationTest:39 - Validationg expected message
+2026-01-20 12:04:15 INFO  TC_001_AccountRegistrationTest:48 - ****Finished TC_001_AccountRegistrationTest ****
+2026-01-20 12:04:19 INFO  TC_002_LoginTest:15 - *** Startinng TC_002_LoginTest ***
+2026-01-20 12:04:21 INFO  TC_002_LoginTest:34 - *** Finished TC_002_LoginTest ***
+2026-01-20 12:19:02 INFO  TC_001_AccountRegistrationTest:15 - ****Staring TC_001_AccountRegistrationTest ****
+2026-01-20 12:19:02 INFO  TC_001_AccountRegistrationTest:19 - Clicked on My_account link
+2026-01-20 12:19:04 INFO  TC_001_AccountRegistrationTest:21 - Clicked on my Registration link
+2026-01-20 12:19:04 INFO  TC_001_AccountRegistrationTest:25 - Providing customer details...
+2026-01-20 12:19:05 INFO  TC_001_AccountRegistrationTest:39 - Validationg expected message
+2026-01-20 12:19:06 INFO  TC_001_AccountRegistrationTest:48 - ****Finished TC_001_AccountRegistrationTest ****
+2026-01-20 12:19:10 INFO  TC_002_LoginTest:15 - *** Startinng TC_002_LoginTest ***
+2026-01-20 12:19:12 INFO  TC_002_LoginTest:34 - *** Finished TC_002_LoginTest ***
